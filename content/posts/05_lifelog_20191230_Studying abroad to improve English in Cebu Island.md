@@ -17,7 +17,7 @@ Starting from this article I will submit some articles about the following topic
 
 - [meal](/posts/cebu-study-meal-en/)
 - [activity](/posts/cebu-study-activity-en/)
-- class in English
-- after study abroad
+- [class in English](/posts/cebu-study-class-en/)
+- [after study abroad](/posts/cebu-study-result-en/)
 
 I will submit an article about meals in Cebu next.
