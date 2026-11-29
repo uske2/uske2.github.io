@@ -11,6 +11,8 @@
     ただし 09_Publish/pages のフォルダがないときは、固定ページには何もしない（警告だけ出す）
   - 必須プロパティがないものや、見つからない画像は警告を出す
     記事：title・date・slug　固定ページ：title・url
+  - 記事のファイル名が「番号_カテゴリー（英語）_日付_タイトル.md」になっていないもの、
+    ファイル名のカテゴリー・日付がプロパティ（categories・date）と合わないものも警告を出す（2026-11-29から）
 
   準備（最初の1回だけ）:
     scripts\publish-path.txt に、09_Publish フォルダの場所を1行で書く。
@@ -84,6 +86,16 @@ if ($hasPages) {
     $warnings.Add("09_Publish/pages がありません。固定ページ（About）はコピーも削除もしていません")
 }
 
+# 記事のファイル名の決まり：番号_カテゴリー（英語）_日付（YYYYMMDD）_タイトル.md（2026-11-29から）
+#   番号_英語名 と、プロパティ categories の値の対応
+$catByPrefix = @{
+    '01_training' = 'トレーニング'
+    '02_reading'  = '読書'
+    '03_tech'     = '技術'
+    '04_study'    = '勉強'
+    '05_lifelog'  = 'ライフログ'
+}
+
 $postNames = @{}
 $pageNames = @{}
 foreach ($item in $items) {
@@ -99,6 +111,25 @@ foreach ($item in $items) {
         foreach ($key in $item.Keys) {
             if ($fm.Groups[1].Value -notmatch "(?m)^$key\s*:\s*\S") {
                 $warnings.Add("${label}: 必須プロパティ $key がありません")
+            }
+        }
+    }
+
+    # 記事のファイル名の確認（固定ページは対象外）
+    if (-not $item.IsPage) {
+        $nm = [regex]::Match($md.Name, '^(\d{2}_[a-z]+)_(\d{8})_.+\.md$')
+        if (-not $nm.Success -or -not $catByPrefix.ContainsKey($nm.Groups[1].Value)) {
+            $warnings.Add("${label}: ファイル名が「番号_カテゴリー_日付_タイトル.md」（例：04_study_20250707_タイトル.md）になっていません")
+        }
+        elseif ($fm.Success) {
+            $front = $fm.Groups[1].Value
+            $cat = [regex]::Match($front, '(?m)^categories\s*:\s*\r?\n\s*-\s*(.+?)\s*$')
+            if (-not $cat.Success -or $cat.Groups[1].Value.Trim('"', "'") -ne $catByPrefix[$nm.Groups[1].Value]) {
+                $warnings.Add("${label}: ファイル名のカテゴリー（$($nm.Groups[1].Value)）と、プロパティ categories が合いません")
+            }
+            $dt = [regex]::Match($front, '(?m)^date\s*:\s*"?(\d{4})-(\d{2})-(\d{2})')
+            if (-not $dt.Success -or ($dt.Groups[1].Value + $dt.Groups[2].Value + $dt.Groups[3].Value) -ne $nm.Groups[2].Value) {
+                $warnings.Add("${label}: ファイル名の日付（$($nm.Groups[2].Value)）と、プロパティ date が合いません")
             }
         }
     }
