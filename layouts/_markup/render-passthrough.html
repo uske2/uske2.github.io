@@ -1,0 +1,10 @@
+{{- /* 数式（$…$・$$…$$）を、ビルドのときにKaTeXでHTMLに変換する。hugo.toml の passthrough と組で使う */ -}}
+{{- $opts := dict "output" "htmlAndMathml" "displayMode" (eq .Type "block") -}}
+{{- with try (transform.ToMath .Inner $opts) -}}
+  {{- with .Err -}}
+    {{- errorf "数式を変換できませんでした（%s）: %s" $.Position . -}}
+  {{- else -}}
+    {{- .Value -}}
+    {{- $.Page.Store.Set "hasMath" true -}}
+  {{- end -}}
+{{- end -}}

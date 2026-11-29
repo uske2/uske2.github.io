@@ -1,0 +1,9 @@
+{{- /* 数式のある記事だけ、KaTeXの表示用スタイルを読み込む（hasMath は render-passthrough.html が立てる）
+       スタイルのバージョンは、Hugoに組み込まれたKaTeXに合わせる（0.18以降はクラス名が katex-thinbox など）。
+       Hugoを上げたら、≠ や 10^5 の表示がずれていないか確かめる。2026-11-29：Hugo 0.170.1 で 0.19.1 が合うことを確認 */ -}}
+{{- if .IsPage -}}
+  {{- $noop := .WordCount -}}
+  {{- if .Store.Get "hasMath" }}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css">
+  {{- end -}}
+{{- end -}}

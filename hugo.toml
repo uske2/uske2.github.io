@@ -64,3 +64,11 @@ hasCJKLanguage = true
 # Obsidianで書いたMarkdown内のHTMLをそのまま出せるようにする
 [markup.goldmark.renderer]
   unsafe = true
+
+# 数式：記事の中の $…$（文中）と $$…$$（独立した行）を数式として扱う
+# 変換は layouts/_markup/render-passthrough.html、表示用のスタイルは layouts/_partials/extend_head.html
+[markup.goldmark.extensions.passthrough]
+  enable = true
+  [markup.goldmark.extensions.passthrough.delimiters]
+    block = [['$$', '$$']]
+    inline = [['$', '$']]

@@ -12,8 +12,8 @@ AtCoder Beginner Contest 169に参加しました。結果はA問題しか解け
 今回はA、B、C問題を振り返ります。
 
 ## A - Multiplication 1
-> 値A×Bを整数として出力せよ。
-> 
+> 値$A \times B$を整数として出力せよ。
+>
 > [https://atcoder.jp/contests/abc169/tasks/abc169\_a](https://atcoder.jp/contests/abc169/tasks/abc169_a)
 
 A問題は特に問題なくだれでも解けます。そして今回はこれしか解けませんでした。汗
@@ -37,20 +37,18 @@ public class AtCoder
 ```
 
 ## B - Multiplication 2
-> N個の整数A1,…,ANが与えられます。
-> 
-> A1×…×AN を求めてください。
-> 
-> ただし、結果が 10^18 を超える場合は、代わりに -1 を出力してください。
-> 
-> 制約
-> 
-> 2≤N≤10^5
-> 
-> 0≤Ai≤10^18
-> 
-> 入力は全て整数である。
-> 
+> $N$個の整数$A_1, \ldots, A_N$が与えられます。
+>
+> $A_1 \times \cdots \times A_N$を求めてください。
+>
+> ただし、結果が$10^{18}$を超える場合は、代わりに$-1$を出力してください。
+>
+> **制約**
+>
+> - $2 \le N \le 10^5$
+> - $0 \le A_i \le 10^{18}$
+> - 入力は全て整数である。
+>
 > [https://atcoder.jp/contests/abc169/tasks/abc169\_b](https://atcoder.jp/contests/abc169/tasks/abc169_b)
 
 桁があふれたときにどのように拾えばいいのか全く見当がつきませんでした。結果として大量のWAを出し、あえなく撃沈しました。
@@ -104,7 +102,7 @@ public class AtCoder
 }
 ```
 
-### 除算で10^18を超えたかどうかの判定をする
+### 除算で10¹⁸を超えたかどうかの判定をする
 もうひとつは、除算を使用して桁あふれを拾う方法です。
 
 ```csharp
@@ -146,18 +144,15 @@ public class AtCoder
 ```
 
 ## C - Multiplication 3
-> A×Bの小数点以下を切り捨て、結果を整数として出力してください。
-> 
-> 制約
-> 
-> 0≤A≤10^15
-> 
-> 0≤B\<10
-> 
-> Aは整数
-> 
-> Bは小数第2位まで与えられる
-> 
+> $A \times B$の小数点以下を切り捨て、結果を整数として出力してください。
+>
+> **制約**
+>
+> - $0 \le A \le 10^{15}$
+> - $0 \le B < 10$
+> - $A$は整数
+> - $B$は小数第2位まで与えられる
+>
 > [https://atcoder.jp/contests/abc169/tasks/abc169\_c](https://atcoder.jp/contests/abc169/tasks/abc169_c)
 
 double型を使用して単純計算を試みるもWA。  
