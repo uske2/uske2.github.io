@@ -15,11 +15,7 @@ However I felt something unusual in my body when it spent 2 days from arrival in
 I thought about causes of it and found the following 3 points.
 
 ### Difference in water hardness
-Water in Cebu is hard water whereas Japanese one is soft water.
-
-This is why most of Japanese have an upset stomach for a week from arrival.
-
-Because there were water servers at everywhere in the language school, there were no opportunity to drink tap water. Even when brushing of teeth or gargling I always used water server. But I could not avoid stomach ache.
+Water in Cebu is hard water whereas Japanese one is soft water. This is why most of Japanese have an upset stomach for a week from arrival. Because there were water servers at everywhere in the language school, there were no opportunity to drink tap water. Even when brushing of teeth or gargling I always used water server. But I could not avoid stomach ache.
 
 ### Stress due to change of lifestyle
 I may have had some stresses due to living with foreigners. Our room had 2 Japanese and 2 Taiwanese. It reminded me of the dormitory life when I was college student.
@@ -29,9 +25,7 @@ The climate in Cebu is everlasting summer. On the other hand, in a room it was v
 
 I had felt stomach ache until I came back to Japan. If I ate too much, I felt a pain. I always focused on how to get a minimum of nutrition during meal at school. Thus I cannot remember the taste of the meal at school :‑o.
 
-However I went to some places to seek delicious meals while seeing my body condition.
-
-In this article I will introduce 3 theme which was particularly impressive to me.
+However I went to some places to seek delicious meals while seeing my body condition. In this article I will introduce 3 theme which was particularly impressive to me.
 
 - Steak at ACACIA STEAKHOUSE
 - Fast Food in (Chowking/Jollibee)
@@ -51,13 +45,7 @@ Flat Iron Steak 495 peso（about 1200 yen）
 I requested medium steak. I could feel elastic of steak every time when I bite it. It was filling food for me.
 
 ## Fast Food in (Chowking/Jollibee)
-My gourmet friend introduced his recommended fast food restaurants to me. If there was time, I thought I would love to stop by these places.
-
-Chowking and Jollibee are fast food restaurant. Chowking serves Chinese cuisine and Jollibee serves hamburger and pasta. Although I was anxious about whether I can find these restaurants, both of them were seen frequently in city.
-
-In Philippines Jollibee is more popular than McDonalds and has No.1 fast food market share.
-
-The time when Jollibee open a store in Japan might come someday.
+My gourmet friend introduced his recommended fast food restaurants to me. If there was time, I thought I would love to stop by these places. Chowking and Jollibee are fast food restaurant. Chowking serves Chinese cuisine and Jollibee serves hamburger and pasta. Although I was anxious about whether I can find these restaurants, both of them were seen frequently in city. In Philippines Jollibee is more popular than McDonalds and has No.1 fast food market share. The time when Jollibee open a store in Japan might come someday.
 
 ### Chowking
 ![](/images/Chowking-991x1024.jpg)
@@ -69,11 +57,7 @@ Price : 75 peso (about 150 yen)
 ### Jollibee
 ![](/images/Jollibee-1024x749.jpg)
 
-At this time my condition was fine and I ordered 5 food including drink. There were 3 carbohydrates, a fried chicken and a cup of cola.Of course after that, I gained weight.
-
-Filipino like sweet taste. A ketchup belonging fried chicken is based banana instead of tomato. Regarding banana ketchup, I think opinions seems to be divided.
-
-All foods were so good except for banana ketchup.
+At this time my condition was fine and I ordered 5 food including drink. There were 3 carbohydrates, a fried chicken and a cup of cola.Of course after that, I gained weight. Filipino like sweet taste. A ketchup belonging fried chicken is based banana instead of tomato. Regarding banana ketchup, I think opinions seems to be divided. All foods were so good except for banana ketchup.
 
 ## Turks Pita Sandwich
 The most impressive food in Cebu was the Turks Pita Sandwich.

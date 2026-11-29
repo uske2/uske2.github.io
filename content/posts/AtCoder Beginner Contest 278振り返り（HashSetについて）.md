@@ -13,9 +13,7 @@ tags:
 
 > [https://atcoder.jp/contests/abc278/tasks/abc278\_c](https://atcoder.jp/contests/abc278/tasks/abc278_c)
 
-最初はListを用いてコーディングしていましたが、何度トライしてみてもTLEとなっていました。解説を読んでHashSetにたどり着きました。
-
-HashSetとListの違いは、HashSetは重複したデータを保持できないという点にあります。
+最初はListを用いてコーディングしていましたが、何度トライしてみてもTLEとなっていました。解説を読んでHashSetにたどり着きました。HashSetとListの違いは、HashSetは重複したデータを保持できないという点にあります。
 
 > HashSet\<T> クラス
 > 

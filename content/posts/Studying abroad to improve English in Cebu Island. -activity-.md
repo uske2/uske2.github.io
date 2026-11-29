@@ -15,9 +15,7 @@ I had only one opportunity to enjoy weekend during stay in Cebu. In this article
 - Climbing Osmena Peak 01Dec2019 (Sun)
 
 ## Whale Shark Watching
-I talked about how to spend weekend in Cebu with 3 Japanese who enrolled in the language school at the same time. And we decided to go to watch Whale Sharks.
-
-In the early morning, we got together at 5:00 and headed toward South Bus Terminal.
+I talked about how to spend weekend in Cebu with 3 Japanese who enrolled in the language school at the same time. And we decided to go to watch Whale Sharks. In the early morning, we got together at 5:00 and headed toward South Bus Terminal.
 
 Whale Sharks come to near the coast in order to eat bait in the morning. When they finish their meal, return back to sea around 11:00. Also it takes 4 hours to go to the destination called Oslob by bus. When I think back, we should have departed more early.
 
