@@ -12,14 +12,14 @@ I had only one opportunity to enjoy weekend during stay in Cebu. In this article
 
 - Whale Shark Watching 30Nov2019 (Sat)
 - Tumalog Water Falls 30Nov2019 (Sat)
-- Climing Osmena Peak 01Dec2019 (Sun)
+- Climbing Osmena Peak 01Dec2019 (Sun)
 
-### Whale Shark Watching
+## Whale Shark Watching
 I talked about how to spend weekend in Cebu with 3 Japanese who enrolled in the language school at the same time. And we decided to go to watch Whale Sharks.
 
 In the early morning, we got together at 5:00 and headed toward South Bus Terminal.
 
-Whale Sharks come to near the coast in order to eat bait in the morning. When they finish their meal ,return back to sea around 11:00. Also it takes 4 hours to go to the destination called Oslob by bus. When I think back, we should have departed more early.
+Whale Sharks come to near the coast in order to eat bait in the morning. When they finish their meal, return back to sea around 11:00. Also it takes 4 hours to go to the destination called Oslob by bus. When I think back, we should have departed more early.
 
 Although it was early morning, South Bus Terminal was very crowded with local people and visitors. When some enigmatic people in bus terminal said something to me, I was careful to them immediately. But once I told that I want to go to Oslob, they told kindly me the gate where the bus heading to Oslob depart from.
 
@@ -53,9 +53,9 @@ We took a simple class about how to breath and some meanings of signals which we
 
 ---
 
-I wore a swim fin and Scuba diving started finally. Once I dived, I became panicky immediately. Because both of mouth and nose were covered in the water, I felt anxiety rapidly. As time goes, I could grasp the techniques of breathing in water. And I had a relax attitude and began to enjoy scenery around myself. But at that time I felt ear pain suddenly due to change of atmospheric pressure. Although I plugged my ear and then ear pain subsided a bit temporally, I became panicky.
+I wore a swim fin and Scuba diving started finally. Once I dived, I became panicky immediately. Because both of mouth and nose were covered in the water, I felt anxiety rapidly. As time goes, I could grasp the techniques of breathing in water. And I had a relax attitude and began to enjoy scenery around myself. But at that time I felt ear pain suddenly due to change of atmospheric pressure. Although I plugged my ear and then ear pain subsided a bit temporarily, I became panicky.
 
-I gradually became used to in the sea and then I felt enjoying the beautiful view. I could enjoy seeing many kind of creatures.Small fishes living coral reef and Sea turtle swimming with Black shark and so on.  
+I gradually became used to in the sea and then I felt enjoying the beautiful view. I could enjoy seeing many kind of creatures. Small fishes living coral reef and Sea turtle swimming with remoras and so on.  
 Suddenly that appeared in front of me. A 5 meters Whale shark swam through me near in a relaxed manner.
 
 ![](/images/Screenshot_20200129_213255_com.huawei.himovie.overseas-1024x485.jpg)
@@ -63,28 +63,28 @@ Suddenly that appeared in front of me. A 5 meters Whale shark swam through me ne
 Because I could not believe that I was able to see Whale sharks near, I was very excited. Including Scuba diving I had good experience so much.
 
 ## Tumalog Water Falls
-After we finished watching whale sharks, we had lunch at restrant nearing the sea. During lunch we talked about next destination and determined to go to Tumalog Water Falls where it takes 15 minutes by car.
+After we finished watching whale sharks, we had lunch at restaurant nearing the sea. During lunch we talked about next destination and determined to go to Tumalog Water Falls where it takes 15 minutes by car.
 
 <iframe src="https://maps.google.com/maps?q=Tumalog%20Falls%2C%20Cebu%20South%20Rd&output=embed" width="100%" height="400" style="border:0;" loading="lazy"></iframe>
 
 [Open in Google Maps (Tumalog Falls, Cebu South Rd)](https://www.google.com/maps/search/?api=1&query=Tumalog%20Falls%2C%20Cebu%20South%20Rd)
 
-We consulted with men who were hanging out at bus stop. they suggested us take to there by their car(round-trip transportation expenses/520 yen per one person). We needed to change from the car to the motorcycle. Tumalog Falls was small-scale and mysterious one rather than powerful falls.
+We consulted with men who were hanging out at bus stop. They suggested us take to there by their car(round-trip transportation expenses/520 yen per one person). We needed to change from the car to the motorcycle. Tumalog Falls was small-scale and mysterious one rather than powerful falls.
 
 ![](/images/IMG_20191130_140412-768x1024.jpg)
 
 ![](/images/IMG_20191130_141351-768x1024.jpg)
 
 ## Osmena Peak
-After we returned to the spot for whale shark, I started to look for the accommodation alone. Although other Japanese had plan to return to Cebu city and sightsee there, I wanted to climb Osmena Peak absolutely. Osmena Peak is the highest mountain in Cebu island. the height of this mountain is only 1015 meter. Moreover It takes only 20 minutes to the top of the mountain because the trail has been improved for visitor.
+After we returned to the spot for whale shark, I started to look for the accommodation alone. Although other Japanese had plan to return to Cebu city and sightsee there, I wanted to climb Osmena Peak absolutely. Osmena Peak is the highest mountain in Cebu island. The height of this mountain is only 1015 meter. Moreover it takes only 20 minutes to the top of the mountain because the trail has been improved for visitor.
 
 This mountain was easy to climb. But this activity was very attractive for me because I had wished to climb mountains for long time.
 
 Although I did not know where the suitable accommodation was located, I started to look for an accommodation and relied to a local motorcycle taxi driver. I talked with the young driver that I would like to find a reasonable hotel and would like you to introduce it to me. And then he introduced the hotel to me at once. I asked the owner of the hotel how much accommodation fee is and he allowed me to decide the fee freely. I paid 800 peso to him.
 
-Although There was a roof and a door which is able to lock in the room, there was no a window. I was bitten many times by mosquitoes during night. I was accompanied by severe itching. A mosquito has possibility to transmit many mosquito-borne disease. Thus I recommend a room having windows.
+Although there was a roof and a door which is able to lock in the room, there was no window. I was bitten many times by mosquitoes during night. I was accompanied by severe itching. A mosquito has possibility to transmit many mosquito-borne disease. Thus I recommend a room having windows.
 
-Next morning I took a motorcycle taxi to Daragete (700 peso). I transferred to more powerful motorcycle and went to the entrance for the mountain (round-trip transportation expenses : 300 peso).
+Next morning I took a motorcycle taxi to Dalaguete (700 peso). I transferred to more powerful motorcycle and went to the entrance for the mountain (round-trip transportation expenses : 300 peso).
 
 <iframe src="https://maps.google.com/maps?q=Osme%C3%B1a%20Peak%20Cebu&output=embed" width="100%" height="400" style="border:0;" loading="lazy"></iframe>
 

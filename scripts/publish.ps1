@@ -14,6 +14,9 @@ publish.ps1
 （このファイルは .gitignore で除外しているので、GitHub には送られない）
 #>
 $ErrorActionPreference = 'Stop'
+# git の出力（UTF-8）を正しく読むため。これがないと日本語のファイル名が文字化けし、
+# 手順3の個人情報の確認で、そのファイルが見つからずに確認されない（2026-11-29に修正）
+[Console]::OutputEncoding = [Text.Encoding]::UTF8
 $siteDir = Split-Path -Parent $PSScriptRoot
 Set-Location $siteDir
 
@@ -74,7 +77,11 @@ Add-Type -AssemblyName System.Drawing
 $warnings = New-Object System.Collections.Generic.List[string]
 foreach ($f in $files) {
     $full = Join-Path $siteDir $f
-    if (-not (Test-Path $full -PathType Leaf)) { continue }
+    if (-not (Test-Path -LiteralPath $full -PathType Leaf)) {
+        # 黙って飛ばさず、確認できなかったことを知らせる
+        $warnings.Add("${f}  ファイルが見つからないため、確認できませんでした")
+        continue
+    }
     $ext = [IO.Path]::GetExtension($f).ToLower()
     if ($textExt -contains $ext -and $f -ne $skipCheck) {
         $lines = [IO.File]::ReadAllLines($full, [Text.Encoding]::UTF8)

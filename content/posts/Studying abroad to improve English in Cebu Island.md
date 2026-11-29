@@ -9,9 +9,9 @@ tags:
   - English
 ---
 Hello there.  
-I had taken TOEIC exam for 2 years and at long last I reached 900 score which had been aimed for long time.(This theme will be written in this web site in the future.)
+I had taken TOEIC exam for 2 years and at long last I reached 900 score which had been aimed for long time. (This theme will be written in this web site in the future.)
 
-My basic English is fine.In order to improve English skill more, I studied in Cebu for 2 weeks from 23Nov2019(sat) to 07Dec2019(sat).Because I have a job, I got short term paid holiday for 2 weeks. I totally satisfied with study abroad in this time.
+My basic English is fine. In order to improve English skill more, I studied in Cebu for 2 weeks from 23Nov2019(sat) to 07Dec2019(sat). Because I have a job, I got short term paid holiday for 2 weeks. I was totally satisfied with study abroad in this time.
 
 Starting from this article I will submit some articles about the following topics in Cebu.
 
