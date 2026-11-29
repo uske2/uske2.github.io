@@ -9,7 +9,7 @@ tags:
 ---
 2022年1月24日(日)に開催されたABC236に参加しました。ABC3問を復習します。
 
-**A - chukodai**
+## A - chukodai
 
 > https://atcoder.jp/contests/abc236/tasks/abc236\_a
 
@@ -49,7 +49,7 @@ class Hello
 }
 ```
 
-**B - Who is missing?**
+## B - Who is missing?
 
 > https://atcoder.jp/contests/abc236/tasks/abc236\_b
 
@@ -97,7 +97,7 @@ class Hello
 }
 ```
 
-**C - Route Map**
+## C - Route Map
 
 > https://atcoder.jp/contests/abc236/tasks/abc236\_c
 

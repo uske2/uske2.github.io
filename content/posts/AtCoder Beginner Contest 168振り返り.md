@@ -7,9 +7,9 @@ categories:
 tags:
   - AtCoder
 ---
-AtCoder Beginner Contest168に参加しました。A、B問題は問題なく解けましたが、C問題に関しては余弦の定理がなんなのかさえわからず、D以降は問題文を読むことだけで精一杯でした。今回は備忘録としてD問題について下記に記します。
+AtCoder Beginner Contest 168に参加しました。A、B問題は問題なく解けましたが、C問題に関しては余弦の定理がなんなのかさえわからず、D以降は問題文を読むだけで精一杯でした。今回は備忘録としてD問題について下記に記します。
 
-**問題**D - .. (Double Dots)****
+## D - .. (Double Dots)
 
 [https://atcoder.jp/contests/abc168/tasks/abc168\_d](https://atcoder.jp/contests/abc168/tasks/abc168_d)
 
@@ -19,7 +19,7 @@ AtCoder Beginner Contest168に参加しました。A、B問題は問題なく解
 
 その後、もっとイメージを具体的にするためにAtCoderの典型問題例を解きました。
 
-**A - 幅優先探索**
+### A - 幅優先探索
 
 [https://atcoder.jp/contests/atc002/tasks/abc007\_3](https://atcoder.jp/contests/atc002/tasks/abc007_3)
 
@@ -78,7 +78,7 @@ namespace AtCoder
 }
 ```
 
-その後いよいよ問題Dを解きました。
+そして、いよいよ問題Dを解きました。
 
 ```csharp
 using System;

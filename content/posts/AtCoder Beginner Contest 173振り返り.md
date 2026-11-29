@@ -7,7 +7,7 @@ categories:
 tags:
   - AtCoder
 ---
-AtCoder Beginner Contest173に参加しました。依然としてC問題を解くことができません。A、B、Cを振り返ります。
+AtCoder Beginner Contest 173に参加しました。依然としてC問題を解くことができません。A、B、C問題を振り返ります。
 
 ## A - Payment
 > お店でN円の商品を買います。
@@ -129,7 +129,7 @@ public class Hello
 > 
 > [https://atcoder.jp/contests/abc173/tasks/abc173\_c](https://atcoder.jp/contests/abc173/tasks/abc173_c)
 
-解説を参照しながらビット全検索で回答を作成しました。
+解説を参照しながらビット全探索で解答を作成しました。
 
 ```csharp
 using System;

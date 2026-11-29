@@ -7,7 +7,7 @@ categories:
 tags:
   - AtCoder
 ---
-AtCoder Beginner Contest169に参加しました。結果はA問題しか解けませんでした。B、C問題までは解きたかったのですが残念です。目標はコンスタントにD問題までをACできることなので、まだまだ道のりは長そうです。
+AtCoder Beginner Contest 169に参加しました。結果はA問題しか解けませんでした。B、C問題までは解きたかったのですが残念です。目標はコンスタントにD問題までをACできることなので、まだまだ道のりは長そうです。
 
 今回はA、B、C問題を振り返ります。
 
@@ -37,7 +37,7 @@ public class AtCoder
 ```
 
 ## B - Multiplication 2
-> 問題文N個の整数A1,…,ANが与えられます。
+> N個の整数A1,…,ANが与えられます。
 > 
 > A1×…×AN を求めてください。
 > 
@@ -64,7 +64,7 @@ BigInteger構造体の何たるかをまずは下記のサイトで勉強しま�
 
 [https://smdn.jp/programming/netfx/mathematics/2\_biginteger/](https://smdn.jp/programming/netfx/mathematics/2_biginteger/)
 
-BitInteger構造体を使用して回答した結果、ACとなりました。
+BigInteger構造体を使用して解答した結果、ACとなりました。
 
 ```csharp
 using System;
@@ -105,7 +105,7 @@ public class AtCoder
 ```
 
 ### 除算で10^18を超えたかどうかの判定をする
-もうひとつの方法は除算を使用して桁あふれを拾う方法です。
+もうひとつは、除算を使用して桁あふれを拾う方法です。
 
 ```csharp
 using System;
@@ -162,7 +162,7 @@ public class AtCoder
 
 double型を使用して単純計算を試みるもWA。  
 かなり初歩的なことですが、2進浮動小数点数の無限小数について考えが及んでいませんでした。  
-もう一度double型(64bit型浮動小数点数点型)ではなぜこの問題に対応できなかったのか下記のサイトを使用して復習しました。C#での対応策はdecimal型(128bit浮動小数点数)で対応する、または整数化する方法です。
+もう一度double型(64bit浮動小数点数型)ではなぜこの問題に対応できなかったのか下記のサイトを使用して復習しました。C#での対応策は、decimal型(128bit浮動小数点数)を使う方法と、整数化する方法です。
 
 [https://dobon.net/vb/dotnet/beginner/floatingpointerror.html](https://dobon.net/vb/dotnet/beginner/floatingpointerror.html)
 
@@ -187,6 +187,6 @@ public class Hello
 
 ```
 
-double型で入力を保持しようとするとその瞬間に誤差が生じてしまいます。そこで小数点を消去してから整数型に変換して最後に100除算しています。
+double型で入力を保持しようとするとその瞬間に誤差が生じてしまいます。そこで小数点を消去してから整数型に変換して最後に100で割っています。
 
 C問題を通して、浮動小数点数の計算について、さらなる勉強の必要性を感じました。

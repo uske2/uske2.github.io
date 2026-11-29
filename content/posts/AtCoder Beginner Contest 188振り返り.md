@@ -55,7 +55,7 @@ class Hello
 }
 ```
 
-## **B - Orthogonality**
+## B - Orthogonality
 > 2つのN次元ベクトルA=(A1,A2,A3,…,AN),B=(B1,B2,B3,…,BN)が与えられます。AとBの内積が0かどうかを判定してください。  
 > すなわち、A1B1+A2B2+A3B3+⋯+ANBN=0 かどうかを判定してください。  
 > ◆制約  

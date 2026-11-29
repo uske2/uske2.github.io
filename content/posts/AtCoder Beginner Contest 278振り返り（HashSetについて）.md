@@ -7,15 +7,15 @@ categories:
 tags:
   - AtCoder
 ---
-結果は２完（A、B）でしたが後々C問題を取り組んだところACできなかったので復習します。
+結果は２完（A、B）でしたが、後日C問題に取り組んだところACできなかったので復習します。
 
-> C - FF
-> 
+## C - FF
+
 > [https://atcoder.jp/contests/abc278/tasks/abc278\_c](https://atcoder.jp/contests/abc278/tasks/abc278_c)
 
 最初はListを用いてコーディングしていましたが、何度トライしてみてもTLEとなっていました。解説を読んでHashSetにたどり着きました。
 
-HashSetとListの違いは重複したデータを保持できないという点にあります。
+HashSetとListの違いは、HashSetは重複したデータを保持できないという点にあります。
 
 > HashSet\<T> クラス
 > 

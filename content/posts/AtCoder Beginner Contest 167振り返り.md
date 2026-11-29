@@ -7,9 +7,9 @@ categories:
 tags:
   - AtCoder
 ---
-AtCoder Beginner Contest 167に参加しました。全検索を用いて解くC問題に歯が立ちませんでした。
+AtCoder Beginner Contest 167に参加しました。全探索を用いて解くC問題に歯が立ちませんでした。
 
-**問題C - Skill Up**
+## C - Skill Up
 
 [https://atcoder.jp/contests/abc167/tasks/abc167\_c](https://atcoder.jp/contests/abc167/tasks/abc167_c)
 
@@ -122,7 +122,7 @@ public class Hello{
 }
 ```
 
-**問題D - Teleporter**
+## D - Teleporter
 
 [https://atcoder.jp/contests/abc167/tasks/abc167\_d](https://atcoder.jp/contests/abc167/tasks/abc167_d)
 
