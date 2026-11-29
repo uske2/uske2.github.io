@@ -1,0 +1,5 @@
+/* Home：挨拶と記事一覧の間を詰める（04_Skill/Obsidian_ブログ公開ルール.md 第7章） */
+.home-info {
+    min-height: auto;          /* 最低の高さ（320px／スマホ260px）をなくし、文の高さに合わせる */
+    margin-bottom: var(--gap); /* 枠の下の余白を48px → 24pxにする */
+}
