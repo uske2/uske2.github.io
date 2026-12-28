@@ -1,5 +1,5 @@
 ---
-title: "OneDriveからGoogleドライブへ（前編）乗り換えを決めた理由"
+title: "OneDriveからGoogleドライブへ（前編）〜乗り換えを決めた理由〜"
 date: 2026-12-26
 slug: onedrive-to-google-drive-1
 categories:
